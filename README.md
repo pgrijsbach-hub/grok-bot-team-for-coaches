@@ -4,7 +4,7 @@ An open template for running a one-person coaching or teaching practice with a s
 
 I'm Paul Bach, a meditation teacher and spiritual life coach in Amsterdam ([paul-bach.com](https://paul-bach.com)). I am not a software developer and I haven't written the code behind this. I describe what I need, and the bots write their own skills and notes with me. This repo is what I've learned so far, cleaned up so someone else can start from it.
 
-> I teach stillness for a living. This setup is how I run a business without losing it: the bots prepare, I decide, and nothing leaves without me.
+> I teach meditation online, this setup is how I run my workflows without losing it: the bots prepare, I decide, and nothing leaves without me.
 
 > **Status:** a working setup, shared honestly. Parts of it are paused to save usage, and some of it hasn't worked (see [What didn't work](#what-didnt-work)). It is a starting point, not a finished product.
 
