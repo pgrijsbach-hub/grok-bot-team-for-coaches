@@ -2,7 +2,7 @@
 
 An open template for running a one-person coaching or teaching practice with a small team of [Grok Bot](https://grok.com) assistants, with **you approving everything that leaves the building**.
 
-I'm Paul Bach, a meditation teacher and spiritual life coach in Amsterdam ([paul-bach.com](https://paul-bach.com)). I am not a software developer and I haven't written the code behind this. I describe what I need, and the bots write their own skills and notes with me. This repo is what I've learned so far, cleaned up so someone else can start from it.
+I'm Paul Bach, a meditation teacher and spiritual life coach in Amsterdam ([paul-bach.com](https://paul-bach.com)). I designed the roles, rules and workflows; the bots write the skills and notes with me. This repo is what I've learned so far, cleaned up so someone else can start from it.
 
 > I teach meditation online, this setup is how I run my workflows without losing it: the bots prepare, I decide, and nothing leaves without me.
 
